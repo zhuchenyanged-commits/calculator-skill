@@ -42,3 +42,8 @@ htmlcov/
 # 临时文件
 *.log
 *.tmp
+
+# 数据文件
+expenses.json
+*.db
+*.sqlite
